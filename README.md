@@ -30,7 +30,11 @@ If you drive coding agents from the terminal, you end up with several sessions r
 Hotaru puts that answer in the corner of your screen. One glance, no pane-hopping.
 
 <p align="center">
-  <img src="assets/menubar.svg" alt="Hotaru in the macOS menu bar: a red dot with a 1/3 badge, and a dropdown listing three agent sessions with their state, path and elapsed time." width="100%">
+  <img src="assets/menubar.png" alt="Hotaru's red 1/3 dot in the menu bar, with a dropdown listing three agent sessions, their state, project and elapsed time." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/states.png" alt="The three states: red while an agent is thinking, green when all are free, hollow grey with no sessions." width="100%">
 </p>
 
 The dot is the whole interface. Open it and you get a line per session with its state, how long it has been in that state, its project path and the model it's running.
