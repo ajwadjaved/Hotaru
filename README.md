@@ -5,6 +5,10 @@
 <h1 align="center">Hotaru</h1>
 
 <p align="center">
+  <strong>A focus manager for coding agents, without the distractions.</strong>
+</p>
+
+<p align="center">
   A single dot in your macOS menu bar that tells you whether your CLI coding agents are<br>
   still working or waiting on you. Red means thinking. Green means free.
 </p>
